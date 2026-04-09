@@ -1,4 +1,4 @@
-### Mapas
+# Mapas
  Mapas Bivariados Población Infantil y Grado de Marginación Urbana
 Muestra la relación entre la Población Infantil (INEGI, 2020) y el Grado de Marginación Urbana (CONAPO, 2020) a nivel manzana en la Colonia Las Peñas y en la alcaldía Iztapalapa en CDMX. Fue hecho en portugués para el proyecto de investigación de una estudiante de posgrado en Brasil. Se elaboró con datos públicos, los cuales se almacenaron en una base de datos espaciales utilizando Dbeaver, Postgres y PostGIS. Se procesaron y representaron en Qgis.   
 
@@ -20,16 +20,16 @@ Este mapa fue elaborado para el proyecto de investigación de un investigador de
 
 <img width="600" alt="Mapa local_v3" src="https://github.com/user-attachments/assets/ed1f2b81-5652-4ee5-851d-e96e63168470" />
 
-####  Desarrollo de tableros dinámicos con Python
+#  Desarrollo de tableros dinámicos con Python
 En el siguiente enlace se muestra un tablero dinámico desarrollado con Python. Los datos fueron procesados con la libreria de Geopandas y representados con Plotly y Seaborn. Clic en el enlace para ver el código e interactuar con el tablero: 
 [Tableros con python ](https://colab.research.google.com/drive/1TiUwED1iMH3uqpiWMnba4uQMbpiljeK9?usp=sharing)
 
 <img width="600" alt="imagen" src="https://github.com/user-attachments/assets/f3c0fc20-89c7-44b3-967e-c656b9f06393" />
 
 
-### Elaboración de Diccionarios de Datos y Metadatos 
+# Elaboración de Diccionarios de Datos y Metadatos 
 ## Metadatos 
-Elaboración de metadatos de acuerdo con la Norma Técnica para la elaboración de Metadatos de los Procesos de Producción de Información Estadística y Geográfica del INEGI y con el software SICAM. 
+Elaboración de metadatos de acuerdo con la Norma Técnica para la elaboración de Metadatos de los Procesos de Producción de Información Estadística y Geográfica del INEGI y con el software SICAM. Puede consultarse un ejemplo de estos en el siguiente enlace: 
 [San Pedro Zacachimalpa (Zona de estudio).html](https://github.com/user-attachments/files/26616584/San.Pedro.Zacachimalpa.Zona.de.estudio.html)
 ## Diccionarios de datos 
 Para la elaboración de diccionarios de datos he tomado como referencia los elaborados por INEGI para documentar los datos producidos. A continuación un ejemplo de un diccionario de datos:  

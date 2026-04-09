@@ -16,10 +16,12 @@ Es un mapa contiene la estructura vial, las localidades urbanas y rurales de la 
 
 ## Mapa a escala local de las colonias Santa Catarina, Santa Catarina (Asociación de colonos) y Fraccionamiento Montenegro en Querétaro. 
 Este mapa fue elaborado para el proyecto de investigación de un investigador de CentroGeo, el propósito era ubicar espacialmente la zona de estudio. Los datos fueron almacenados y procesados en bases de datos espaciales (Postgres y PostGis) y representados en Qgis. 
+
 <img width="600" alt="Mapa local_v3" src="https://github.com/user-attachments/assets/ed1f2b81-5652-4ee5-851d-e96e63168470" />
 
 ## Desarrollo de tableros dinámicos con Python
 En el siguiente enlace se muestra un tablero dinámico desarrollado con Python. Los datos fueron procesados con la libreria de Geopandas y representados con Plotly y Seaborn. Clic en el enlace para ver el código e interactuar con el tablero: 
 [Tableros con python ](https://colab.research.google.com/drive/1TiUwED1iMH3uqpiWMnba4uQMbpiljeK9?usp=sharing)
+
 <img width="600" alt="imagen" src="https://github.com/user-attachments/assets/f3c0fc20-89c7-44b3-967e-c656b9f06393" />
 

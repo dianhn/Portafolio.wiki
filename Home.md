@@ -28,14 +28,19 @@ En el siguiente enlace se muestra un tablero dinámico desarrollado con Python. 
 
 
 # Elaboración de Diccionarios de Datos y Metadatos 
+## Lineamientos para la generación de información geográfica en el Ayuntamiento de Puebla
+Diseñé lineamientos para la producción, gestión y documentación de datos geográficos con base en el marco regulatorio vigente en México. El cual se puede consultar en el siguiente enlace: 
+[Lineamientos para la generación de información geográfica](https://gobiernoabierto.pueblacapital.gob.mx/transparencia_file/implan/77.fracc01/guia_para_la_generacion_de_informacion_geo_2022.pdf)
+
 ## Metadatos 
 Elaboración de metadatos de acuerdo con la Norma Técnica para la elaboración de Metadatos de los Procesos de Producción de Información Estadística y Geográfica del INEGI y con el software SICAM. Puede consultarse un ejemplo de estos en el siguiente enlace: 
 [San Pedro Zacachimalpa (Zona de estudio).html](https://github.com/user-attachments/files/26616584/San.Pedro.Zacachimalpa.Zona.de.estudio.html)
+
 ## Diccionarios de datos 
 Para la elaboración de diccionarios de datos he tomado como referencia los elaborados por INEGI para documentar los datos producidos. A continuación un ejemplo de un diccionario de datos:  
 [Pozos.xlsx](https://github.com/user-attachments/files/26616597/Pozos.xlsx)
 de datos 
 
-### Mapas WEB en ArcGIS Online 
+# Mapas WEB en ArcGIS Online 
 En el Instituto Municipal de Planeación elaboré algunos mapas web que en su momento estaban disponibles para consulta pública de: Carta Urbana Digital 2016, las Zonas de Atención Prioritarias. 
 [Mapa WEB](https://implanpuebla.maps.arcgis.com/home/index.html)
